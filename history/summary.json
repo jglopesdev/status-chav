@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/grupocomeri.chav.io.ico",
     "slug": "chav-site",
     "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.91%",
+    "uptimeDay": "94.17%",
+    "uptimeWeek": "99.17%",
+    "uptimeMonth": "99.81%",
+    "uptimeYear": "99.91%",
     "time": 511,
-    "timeDay": 474,
+    "timeDay": 500,
     "timeWeek": 450,
-    "timeMonth": 490,
+    "timeMonth": 493,
     "timeYear": 511,
     "dailyMinutesDown": {
-      "2026-12-18": 5
+      "2026-12-18": 84
     }
   },
   {
@@ -25,16 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/grupocomeri.chav.io.ico",
     "slug": "chav-copias",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.92%",
+    "uptimeDay": "94.51%",
+    "uptimeWeek": "99.22%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.92%",
     "time": 500,
-    "timeDay": 470,
+    "timeDay": 511,
     "timeWeek": 450,
-    "timeMonth": 483,
+    "timeMonth": 486,
     "timeYear": 500,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-18": 79
+    }
   }
 ]
