@@ -4,11 +4,11 @@
     "url": "https://grupocomeri.chav.io/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/grupocomeri.chav.io.ico",
     "slug": "chav-site",
-    "status": "up",
+    "status": "down",
     "uptime": "99.22%",
-    "uptimeDay": "84.28%",
-    "uptimeWeek": "92.37%",
-    "uptimeMonth": "98.24%",
+    "uptimeDay": "83.94%",
+    "uptimeWeek": "92.32%",
+    "uptimeMonth": "98.23%",
     "uptimeYear": "99.22%",
     "time": 509,
     "timeDay": 441,
@@ -18,7 +18,8 @@
     "dailyMinutesDown": {
       "2026-12-18": 389,
       "2026-12-19": 154,
-      "2026-12-20": 226
+      "2026-12-20": 226,
+      "2026-12-21": 5
     }
   },
   {
@@ -26,9 +27,9 @@
     "url": "https://grupocomeri.chav.io/api/chav/saude/copias",
     "icon": "https://icons.duckduckgo.com/ip3/grupocomeri.chav.io.ico",
     "slug": "chav-copias",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "84.62%",
+    "uptimeDay": "84.61%",
     "uptimeWeek": "92.51%",
     "uptimeMonth": "98.28%",
     "uptimeYear": "99.24%",
@@ -40,7 +41,8 @@
     "dailyMinutesDown": {
       "2026-12-18": 379,
       "2026-12-19": 154,
-      "2026-12-20": 221
+      "2026-12-20": 221,
+      "2026-12-21": 0
     }
   }
 ]
